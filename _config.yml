@@ -116,6 +116,9 @@ social:
 
 
 # Analytics
+visitor_map:
+  counter_id: "3323919563" # Stats4U visitor globe
+
 analytics:
   provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:

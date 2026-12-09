@@ -19,5 +19,6 @@
     <p class="author__bio">Assistant researcher fellow in Harbin Institute of Technology (Shenzhen)</p>
     <p class="author__email"><a href="mailto:shahao@hit.edu.cn">shahao@hit.edu.cn</a></p>
     {% if author.uri %}<p class="author__email"><a href="{{ author.uri }}">中文主页</a></p>{% endif %}
+    {% if site.visitor_map.counter_id %}{% include visitor-map.html %}{% endif %}
   </div>
 </div>

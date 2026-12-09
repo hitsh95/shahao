@@ -258,3 +258,58 @@
     }
   }
 }
+
+.visitor-map {
+  width: 198px;
+  max-width: 100%;
+  margin-top: 0.65rem;
+  padding: 8px;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  background: #fff;
+  color: #17233c;
+}
+
+.visitor-map__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 0.4rem;
+  margin-bottom: 5px;
+
+  h2 {
+    margin: 0;
+    font-size: 0.75rem;
+    line-height: 1.25;
+  }
+}
+
+.visitor-map__privacy {
+  font-size: 0.65rem;
+  color: #4b5563;
+}
+
+.visitor-map__globe {
+  width: 100%;
+}
+
+.visitor-map__summary {
+  text-align: center;
+
+  p {
+    margin: 0.3rem 0 0;
+    font-size: 0.7rem;
+    line-height: 1.35;
+  }
+
+  strong {
+    margin-left: 0.15rem;
+    color: #0c607a;
+  }
+
+  .visitor-map__preview {
+    color: #526579;
+    font-size: 0.63rem;
+  }
+}

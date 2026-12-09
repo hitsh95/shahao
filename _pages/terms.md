@@ -11,7 +11,11 @@ modified: 2016-06-06
 
 The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+First and foremost, I will never share your email address without your direct consent.
+
+### Visitor Map Privacy
+
+This site uses a visitor globe from Stats4U. The service uses visitors’ IP addresses to estimate their locations and displays aggregate counts by country or region. Details about the data it processes are available in the [Stats4U privacy policy](https://www.stats4u.net/privacy-embed).
 
 ### Log Files
 
