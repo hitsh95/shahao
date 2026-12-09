@@ -110,8 +110,16 @@ redirect_from:
 
 
 <section class="home-section">
-  <h2>Recent News</h2>
-  <ul class="home-news-list">
+  <h2 id="recent-news">Recent News</h2>
+  <ul class="home-news-list" aria-labelledby="recent-news" tabindex="0">
+    <li>
+      <time class="home-news-time" datetime="2026-11">Nov. 2026</time>
+      <span class="home-news-body">👏Received funding from the Guangdong Provincial Natural Science Foundation (General Program).</span>
+    </li>
+    <li>
+      <time class="home-news-time" datetime="2026-11">Nov. 2026</time>
+      <span class="home-news-body">👏Received funding from the Shenzhen Natural Science Foundation (General Program).</span>
+    </li>
     <li>
       <span class="home-news-time">Oct. 2026</span>
       <span class="home-news-body">
@@ -178,8 +186,10 @@ redirect_from:
 </section>
 
 <section class="home-section">
-  <h2>Honors & Awards</h2>
+  <h2>Honors &amp; Projects</h2>
   <ul class="home-compact-list">
+     <li><span class="home-item-time">2026</span><span class="home-item-body">Guangdong Provincial Natural Science Foundation (General Program) </span></li>
+     <li><span class="home-item-time">2026</span><span class="home-item-body">Shenzhen Natural Science Foundation (General Program) </span></li>
      <li><span class="home-item-time">2026</span><span class="home-item-body">Principal Investigator, National Natural Science Foundation of China (NSFC) Young Scientists Fund (Category C) </span></li>
      <li><span class="home-item-time">2025</span><span class="home-item-body">World Artificial Intelligence Conference Youth Outstanding Paper Nomination Award, Shanghai Association for Science and Technology</span></li>
     <li><span class="home-item-time">2024</span><span class="home-item-body">BYD Doctoral Scholarship, Harbin Institute of Technology (Shenzhen)</span></li>
@@ -188,5 +198,5 @@ redirect_from:
 </section>
 
 <div class="home-note">
-  Additional publications can be found on the <a href="/publications/">full publications page</a>.
+  Additional publications can be found on the <a href="{{ base_path }}/publications/">full publications page</a>.
 </div>
